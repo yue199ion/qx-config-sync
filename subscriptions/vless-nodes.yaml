@@ -1,3 +1,5 @@
+# VLESS nodes only (AnyTLS not included - not supported in Clash for QX)
+# France 03 WS + 24 Reality nodes, kept after phone speed test 2026-12-01
 proxies:
 - name: 🇫🇷 法国 03 | WS
   type: vless
@@ -14,3 +16,339 @@ proxies:
     path: /ws
     headers:
       Host: vip.user.nasdaq.com
+- name: AU-1
+  type: vless
+  server: 45.136.14.186
+  port: 20087
+  uuid: fcc6c010-c16f-43d4-a190-698584051101
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: WSBXvKYNzPjC4qzW1ZA4fgAwkKHpdwg215YRhiWCZnQ
+    short-id: ''
+- name: AU-2
+  type: vless
+  server: 38.180.149.209
+  port: 20087
+  uuid: 55af61d7-24cb-4c9a-b242-826e10f88221
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 6j2UYO7bcqD6-CgKlCJoRUM4JQiTqWhXlKoSvZaWiDk
+    short-id: ''
+- name: CN-1
+  type: vless
+  server: www.microsoft.com
+  port: 443
+  uuid: 8f9dc380-fa9e-46e1-93c5-016987cbd17c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: microsoft.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: TsUbtUAeEG2WvSJaS-LOnI9Zx8i-QWI8bfvI212caG4
+    short-id: ''
+- name: DE-1
+  type: vless
+  server: 38.147.172.10
+  port: 20087
+  uuid: 454dc2f3-f7d5-498d-8f6a-c4dd89a5b6b0
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: vx7HI5YBEytRE3DQwmlYtjGAAobl7C9rZ0EGWkJS5zg
+    short-id: ''
+- name: FR-1
+  type: vless
+  server: 38.180.95.173
+  port: 20087
+  uuid: 314d4d4b-6fd4-4f15-976c-e01637796112
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: eeD3HWm_q2WrhZd94R8nEehP5G3O1CDUkADEAJiO4n4
+    short-id: ''
+- name: GB-1
+  type: vless
+  server: 85.189.89.161
+  port: 20087
+  uuid: 2e4adfb0-96ff-4dcc-8a7d-a9833472dcb1
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 6LTR8g6loBKuQU4_ClXBcNJ0RGYAv7DLoXlCRiYLjwA
+    short-id: ''
+- name: GB-2
+  type: vless
+  server: 68.64.181.82
+  port: 20087
+  uuid: f37565c7-bfa6-46ba-bbc7-a9fc4e042d50
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: ql07TFKg3oMkiGRGAcA2335DtHasnTHj_46z6U2EiGg
+    short-id: ''
+- name: HK-1
+  type: vless
+  server: 83.229.127.71
+  port: 20087
+  uuid: 59ab89ed-9052-4920-a4fe-a9e4120e642a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: k7VOcoQ774wTjAGICed51jhDZarT1Kb6dhSlq-2LeD0
+    short-id: ''
+- name: HK-2
+  type: vless
+  server: 38.180.95.172
+  port: 20087
+  uuid: f0985d9b-9165-45af-8937-63ff20fb91ac
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 1OHowGnV6GwiTmKkFwrc8E7LYRXHyZ-hBjbYTShq1jg
+    short-id: ''
+- name: JP-1
+  type: vless
+  server: 103.143.81.24
+  port: 20087
+  uuid: 4125878c-8cd5-4e2e-8e07-eca469c03e85
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: lT0Tq10qFAJItnnPw9RjOizcHeAA0JZl_wC1DsqEKj0
+    short-id: ''
+- name: JP-2
+  type: vless
+  server: 85.189.89.168
+  port: 20087
+  uuid: 0c38a108-ce01-478a-bb0d-7e8d7956a3a2
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: HsjWALtbHmbLiZo-u8gXc1ESXfBy-qBt8GYgaXPNWHc
+    short-id: ''
+- name: JP-3
+  type: vless
+  server: 38.180.95.192
+  port: 20087
+  uuid: 03301a00-ef9a-437d-b9c3-a0e79f03a06e
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: WUOES5R9tT4dR6arZGX-r49BRfY0i9fCh33rPptmKkQ
+    short-id: ''
+- name: JP-4
+  type: vless
+  server: 45.152.64.77
+  port: 20087
+  uuid: 01816c53-3f30-47d6-923a-1b76aaf8a133
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: gH9zGoyk29-Evj9KNcD_YFZJSuVh7AC_gp0I44rmqEM
+    short-id: ''
+- name: JP-5
+  type: vless
+  server: 38.180.150.111
+  port: 20087
+  uuid: 2a0d169a-3b12-4170-87a8-56f690cffe75
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: ckMosj2rJ1P8g_zTG-4yq8Q6jkHj6nT-yiOv7Sdfg0w
+    short-id: ''
+- name: KR-1
+  type: vless
+  server: 38.147.173.119
+  port: 20087
+  uuid: 9eb3cf97-89f0-4817-a56a-1ea9e0d20f2c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: S9NY4MTQ4_TcYT3RvdUERbDW6Dfn74ba1qQ7rtyV-3E
+    short-id: ''
+- name: KR-2
+  type: vless
+  server: 38.180.150.151
+  port: 20087
+  uuid: 71d89729-0d1f-4133-80f8-ff7c5a6ca6d1
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 2hwx5m-M7_gZcJgWzpH8Dbae9xQ-IQWdCcs2HREkfko
+    short-id: ''
+- name: KR-3
+  type: vless
+  server: 85.189.89.191
+  port: 20087
+  uuid: fa2db24a-e5cc-45e4-a035-6558b333a4f8
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 3ZUIYcvud5o3yOyR8C0tTHgw4oZeiLIHeQj1RZ_CoEA
+    short-id: ''
+- name: KR-4
+  type: vless
+  server: 38.180.149.224
+  port: 20087
+  uuid: c3f8154e-e6d3-40ce-b53e-7215fd96de5d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: q7cUSh9cmnxEDBTz2eQQF7b3luX0YZi9jp7CHgOVFS0
+    short-id: ''
+- name: SG-1
+  type: vless
+  server: 45.136.14.83
+  port: 20087
+  uuid: e1ab22b4-3f79-4dd3-99d9-75da82ca2544
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: T_X2XQ4_LG38ueptBYxfFTKBen10UYm2ntePnuZ8F2o
+    short-id: ''
+- name: US-1
+  type: vless
+  server: 38.207.177.206
+  port: 20087
+  uuid: 628cd8f8-ee09-4e79-8f3b-d7e8787a1d88
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: lXnyL6nDhuuADH9PltHYIFDjlQrJFP67EsbLYfcJywM
+    short-id: ''
+- name: US-2
+  type: vless
+  server: 38.180.149.71
+  port: 20087
+  uuid: 31020df0-6aed-40a6-a84f-25296c07f80a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 7RIUTTFMeW_Jag3aT-XmbJipce7w3COFC0CQ1qiIZmk
+    short-id: ''
+- name: US-3
+  type: vless
+  server: 45.145.229.86
+  port: 20087
+  uuid: a5620493-0213-4f78-a9b8-a9f10bd9050f
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: P6DVdvhFW9_5Bbsxi--3QwhvYAc-kuVv0exlevPp-20
+    short-id: ''
+- name: US-4
+  type: vless
+  server: 83.229.127.243
+  port: 20087
+  uuid: f8b1df1f-3f83-43c6-af8e-588d11bb5374
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: i3TyUPQs67R7GH0UnLegIvefbV_At0GsPEkDqA4TwWw
+    short-id: ''
+- name: US-5
+  type: vless
+  server: 45.152.64.55
+  port: 20087
+  uuid: 0418c0bb-101b-4974-a62b-1b5dae7749ac
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aws.amazon.com
+  skip-cert-verify: true
+  fingerprint: chrome
+  reality-opts:
+    public-key: 1dUWjcbtjv24fyObEYLGJL8c17YYoC4MseN0xbGvLGU
+    short-id: ''
