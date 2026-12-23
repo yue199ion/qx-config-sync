@@ -1,0 +1,7 @@
+{
+  "name": "天府通签到",
+  "description": "天府通小天积分每日签到, 需先用诊断重写抓一次请求头",
+  "task": [
+    "5 8 * * * https://raw.githubusercontent.com/yue199ion/qx-config-sync/main/scripts/tft_signin.js, tag=天府通签到, enabled=true"
+  ]
+}
