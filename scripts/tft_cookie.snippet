@@ -1,0 +1,3 @@
+# 天府通签到请求头自动更新 (常开, 只匹配 queryBubble 一个接口)
+hostname = shequ.cdtft.cn
+^https:\/\/shequ\.cdtft\.cn\/gateway-customer\/integral-task\/api\/open\/queryBubble url script-request-header https://raw.githubusercontent.com/yue199ion/qx-config-sync/main/scripts/tft_cookie.js
