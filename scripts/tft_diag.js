@@ -1,33 +1,19 @@
-// 天府通小天福利接口诊断 (临时, 抓完即删)
-// 只记录请求的方法/域名/路径/请求头名与长度/Body键名, 不记录任何凭证值, 数据只存本机 BoxJS tft_diag_log
-const KEY = "tft_diag_log";
-function load() { try { return JSON.parse($prefs.valueForKey(KEY) || "[]"); } catch (e) { return []; } }
-function save(a) { $prefs.setValueForKey(JSON.stringify(a.slice(-120)), KEY); }
-function maskKeys(obj) {
-  if (!obj || typeof obj !== "object") return typeof obj;
-  const o = {};
-  for (const k in obj) { const v = obj[k]; o[k] = (v && typeof v === "object") ? maskKeys(v) : (typeof v + ":" + String(v).length); }
-  return o;
-}
+// 天府通小天福利诊断 v2 (临时, 抓完即删)
+// 1) 把 shequ.cdtft.cn integral-task 请求头存本机 BoxJS tft_headers (签到脚本要用, 不要外发)
+// 2) 把 queryBubble / queryTaskList 明文响应存 tft_bubble / tft_tasks (可发给 Atlas 分析)
 try {
   const url = $request.url;
-  const u = url.match(/^https?:\/\/([^\/]+)(\/[^?]*)/) || [];
-  const log = load();
   if (typeof $response !== "undefined" && $response) {
-    // 响应: 只记状态码和 body 是否 JSON 及顶层键名
-    let keys = "";
-    try { keys = Object.keys(JSON.parse($response.body || "{}")).join(","); } catch (e) { keys = "非JSON:" + ($response.body || "").length; }
-    log.push({ t: Date.now(), kind: "resp", host: u[1], path: u[2], status: $response.statusCode, keys });
-  } else {
-    const headers = {};
-    for (const k in ($request.headers || {})) headers[k] = String($request.headers[k]).length;
-    let bodyInfo = "";
-    if ($request.body) {
-      try { bodyInfo = JSON.stringify(maskKeys(JSON.parse($request.body))); }
-      catch (e) { bodyInfo = "非JSON:" + $request.body.length; }
+    if (url.indexOf("/api/open/queryBubble") > -1) $prefs.setValueForKey($response.body || "", "tft_bubble");
+    if (url.indexOf("/api/task/queryTaskList") > -1) $prefs.setValueForKey($response.body || "", "tft_tasks");
+  } else if (url.indexOf("shequ.cdtft.cn") > -1 && url.indexOf("integral-task") > -1) {
+    const h = $request.headers || {};
+    const keep = {};
+    ["token","Authorization","userId","qrUserId","deviceNumber","clientType","currentVersionName","mobilePhoneModel","systemVersion","User-Agent","Origin","Referer"].forEach(k => { if (h[k]) keep[k] = h[k]; });
+    if (keep.token) {
+      $prefs.setValueForKey(JSON.stringify(keep), "tft_headers");
+      $notify("天府通诊断", "请求头已保存", "再去 BoxJS 复制 tft_bubble 和 tft_tasks 发给 Atlas");
     }
-    log.push({ t: Date.now(), kind: "req", method: $request.method, host: u[1], path: u[2], headers, body: bodyInfo });
   }
-  save(log);
 } catch (e) {}
 $done({});
