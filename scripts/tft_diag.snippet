@@ -1,0 +1,4 @@
+# 天府通小天福利诊断(临时, 抓完禁用/删除)
+hostname = *.cdtft.cn
+^https:\/\/[^\/]*\.?cdtft\.cn\/ url script-request-header https://raw.githubusercontent.com/yue199ion/qx-config-sync/main/scripts/tft_diag.js
+^https:\/\/[^\/]*\.?cdtft\.cn\/ url script-response-body https://raw.githubusercontent.com/yue199ion/qx-config-sync/main/scripts/tft_diag.js
